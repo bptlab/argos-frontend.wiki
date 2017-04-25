@@ -1,0 +1,1 @@
+![Frontend Architecture 2.0](https://github.com/bptlab/wiki-resources/blob/master/argos-frontend/frontend-architecture-2.0.png)
